@@ -1,0 +1,557 @@
+[
+  {
+    "id": "8f2b1c94-3d6e-4a71-9c2b-5e7a1f4d0c31",
+    "createdAt": "2026-11-10T17:00:00.000Z",
+    "article": {
+      "title": "Gemeente Eindhoven trekt 2,4 miljoen uit voor wijkcentra",
+      "body": "De gemeente Eindhoven maakt 2,4 miljoen euro vrij om wijkcentra in de stad te versterken. Het geld gaat naar zeven centra in buurten waar de voorzieningen onder druk staan.\n\nWethouder Maartje van der Laan (Participatie) maakte het besluit woensdag bekend tijdens een bijeenkomst in het wijkcentrum aan de Boschdijk. Volgens haar is het bedrag een eerste stap en moet er in het voorjaar een structureel plan liggen.\n\nDe centra krijgen het geld niet als losse subsidie, maar via een meerjarige afspraak. Buurtorganisaties moeten wel zelf met een plan komen. In de wijken Doornakkers en Woensel-Noord is behoefte aan extra ruimte voor jongerenwerk en taalcursussen.\n\nDe oppositie reageert verdeeld. Het CDA noemt het besluit \"noodzakelijk maar laat\", terwijl de VVD wil dat de gemeente eerst de bestaande exploitatie tegen het licht houdt.",
+      "source": "voorbeeld",
+      "sourceName": "RSS · Studio040",
+      "publishedAt": "18:02",
+      "url": null
+    },
+    "outputs": {
+      "title": "Eindhoven zet 2,4 miljoen in voor zeven wijkcentra",
+      "push": "De gemeente Eindhoven trekt 2,4 miljoen euro uit voor zeven wijkcentra. Buurtorganisaties moeten zelf met een plan komen; in het voorjaar volgt een structureel voorstel.",
+      "bullets": [
+        "De gemeente Eindhoven maakt 2,4 miljoen euro vrij voor zeven wijkcentra.",
+        "Wethouder Maartje van der Laan (Participatie) kondigde het besluit woensdag aan.",
+        "Het geld komt via een meerjarige afspraak; buurtorganisaties leveren zelf een plan.",
+        "In Doornakkers en Woensel-Noord is extra ruimte nodig voor jongerenwerk en taalcursussen.",
+        "Het CDA noemt het besluit noodzakelijk maar laat; de VVD wil eerst de exploitatie tegen het licht."
+      ],
+      "diep": "De gemeente Eindhoven maakt 2,4 miljoen euro vrij om wijkcentra in de stad te versterken. Het geld gaat naar zeven centra in buurten waar de voorzieningen onder druk staan.\n\nWethouder Maartje van der Laan (Participatie) maakte het besluit woensdag bekend tijdens een bijeenkomst in het wijkcentrum aan de Boschdijk. Volgens haar is het bedrag een eerste stap en moet er in het voorjaar een structureel plan liggen.\n\nDe centra krijgen het geld niet als losse subsidie, maar via een meerjarige afspraak. Buurtorganisaties moeten wel zelf met een plan komen. In de wijken Doornakkers en Woensel-Noord is behoefte aan extra ruimte voor jongerenwerk en taalcursussen.\n\nDe oppositie reageert verdeeld. Het CDA noemt het besluit \"noodzakelijk maar laat\", terwijl de VVD wil dat de gemeente eerst de bestaande exploitatie tegen het licht houdt.\n\nDe wethouder zegt die controle te steunen. \"We beginnen niet met een blanco cheque,\" zei Van der Laan. De zeven centra horen in januari hoe hoog hun bijdrage precies is.",
+      "radio": [
+        {
+          "at": 0,
+          "text": "De gemeente Eindhoven trekt 2,4 miljoen euro uit voor zeven wijkcentra.",
+          "words": 11
+        },
+        {
+          "at": 4,
+          "text": "Het geld is bedoeld voor buurten waar voorzieningen onder druk staan.",
+          "words": 11
+        },
+        {
+          "at": 8,
+          "text": "Wethouder Maartje van der Laan noemt het bedrag een eerste stap.",
+          "words": 11
+        },
+        {
+          "at": 13,
+          "text": "Buurtorganisaties moeten zelf met een plan komen voor hun wijkcentrum.",
+          "words": 10
+        },
+        {
+          "at": 17,
+          "text": "In Doornakkers en Woensel-Noord is extra ruimte nodig voor jongerenwerk.",
+          "words": 10
+        },
+        {
+          "at": 20,
+          "text": "In het voorjaar moet er een structureel plan liggen.",
+          "words": 9
+        }
+      ],
+      "radioWords": 62,
+      "radioSentences": 6,
+      "en": {
+        "title": "Eindhoven sets aside 2.4 million euros for community centres",
+        "lead": "The city of Eindhoven is making 2.4 million euros available for seven community centres in neighbourhoods where facilities are under pressure.",
+        "bullets": [
+          "Eindhoven is investing 2.4 million euros in seven community centres.",
+          "Alderman Maartje van der Laan announced the decision on Wednesday.",
+          "The money is tied to a multi-year agreement; local organisations must submit their own plans.",
+          "Extra space for youth work and language courses is needed in Doornakkers and Woensel-Noord.",
+          "The CDA calls the decision necessary but late; the VVD wants a review of existing costs first."
+        ],
+        "body": "The money will go to seven centres in neighbourhoods where facilities are under pressure. The city says the investment is a first step towards a structural plan next spring.\n\nAlderman Maartje van der Laan (Participation) presented the decision at the community centre on the Boschdijk. She stressed that organisations will have to come up with their own plans and that existing spending will be reviewed.\n\nOpposition parties are divided. The CDA believes the decision is necessary but late, while the VVD wants the city to examine the current operating costs before releasing more money."
+      }
+    },
+    "checks": [
+      {
+        "id": "push",
+        "label": "Push binnen 200",
+        "status": "ok",
+        "detail": "169 van 200 tekens"
+      },
+      {
+        "id": "bullets",
+        "label": "Vijf bullets",
+        "status": "ok",
+        "detail": "5 van 5"
+      },
+      {
+        "id": "money",
+        "label": "Bedragen kloppen",
+        "status": "ok",
+        "detail": "3 bedragen naast de bron gelegd"
+      },
+      {
+        "id": "names",
+        "label": "Namen kloppen",
+        "status": "ok",
+        "detail": "Alle eigennamen staan in de bron"
+      },
+      {
+        "id": "radio",
+        "label": "Audio past",
+        "status": "ok",
+        "detail": "62 woorden · 6 regels"
+      },
+      {
+        "id": "english",
+        "label": "Engels compleet",
+        "status": "ok",
+        "detail": "94 woorden"
+      }
+    ],
+    "meta": {
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "ms": 4200,
+      "at": "2026-11-10T17:00:00.000Z"
+    },
+    "audio": {
+      "mime": "audio/mpeg",
+      "base64": "SUQzBAAAAAAAIlRTU0UAAAAOAAADTGF2ZjYxLjcuMTAwAAAAAAAAAAAAAAD/83DAAAAAAAAAAAAASW5mbwAAAA8AAAE1AAAgGAAICw0QEhUXGRweISQmKSsuMDM1Nzo8QEJER0lMTlFTVVhbXWBiZWdqbG5xc3d5e36Ag4WIioyPkpWXmZyeoaOmqKqusLO1t7q8v8HExsnMztHT1dja3d/i5efq7O7x8/b4+/0AAAAATGF2YzYxLjE5AAAAAAAAAAAAAAAAJAPwAAAAAAAAIBhbYcrHAAAAAAAAAAAAAAAAAP/zEMQAAAADSAAAAABMQU1FVUxBTUUzLjEw//MQxA0AAANIAAAAADBVVVVVTEFNRTMuMTD/8xDEGgAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMQnAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxDQAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDEQQAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMROAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxFsAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDEaAAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMR1AAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxIIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDEjwAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMScAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxKkAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDEtgAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTDAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxNAAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE3QAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTqAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVMQU1FMy4xMP/zEMTyAAADSAAAAAAwVVVVVUxBTUUzLjEw//MQxPIAAANIAAAAADBVVVVVTEFNRTMuMTD/8xDE8gAAA0gAAAAAMFVVVVVVVVVVVVVVVf/zEMTyAAADSAAAAABVVVVVVVVVVVVVVVVV//MQxPIAAANIAAAAAFVVVVVVVVVVVVVVVVX/8xDE8gAAA0gAAAAAVVVVVVVVVVVVVVVVVf/zEMTyAAADSAAAAABVVVVVVVVVVVVVVVVV//MQxPIAAANIAAAAAFVVVVVVVVVVVVVVVVX/8xDE8gAAA0gAAAAAVVVVVVVVVVVVVVVVVf/zEMTyAAADSAAAAABVVVVVVVVVVVVVVVVV//MQxPIAAANIAAAAAFVVVVVVVVVVVVVVVVX/8xDE8gAAA0gAAAAAVVVVVVVVVVVVVVVVVf/zEMTyAAADSAAAAABVVVVVVVVVVVVVVVVV//MQxPIAAANIAAAAAFVVVVVVVVVVVVVVVVX/8xDE8gAAA0gAAAAAVVVVVVVVVVVVVVVVVf/zEMTyAAADSAAAAABVVVVVVVVVVVVVVVVV//MQxPIAAANIAAAAAFVVVVVVVVVVVVVVVVX/8xDE8gAAA0gAAAAAVVVVVVVVVVVVVVVVVf/zEMTyAAADSAAAAABVVVVVVVVVVVVVVVVV//MQxPIAAANIAAAAAFVVVVVVVVVVVVVVVVX/8xDE8gAAA0gAAAAAVVVVVVVVVVVVVVVVVQ=="
+    },
+    "reel": {
+      "accent": "#c0271a",
+      "scenes": [
+        {
+          "kind": "intro",
+          "kicker": "POLITIEK",
+          "title": "2,4 miljoen voor de buurt",
+          "caption": "Zeven wijkcentra in Eindhoven krijgen een meerjarige afspraak."
+        },
+        {
+          "kind": "stat",
+          "kicker": "HET BEDRAG",
+          "title": "€ 2,4 miljoen",
+          "caption": "voor zeven wijkcentra in de stad."
+        },
+        {
+          "kind": "quote",
+          "kicker": "DE WETHOUDER",
+          "title": "Het is een eerste stap, geen eindpunt.",
+          "caption": "Maartje van der Laan · Participatie"
+        },
+        {
+          "kind": "outro",
+          "kicker": "STUDIO040",
+          "title": "Lees het hele verhaal",
+          "caption": "De redactie controleerde namen, plaatsen en getallen."
+        }
+      ]
+    },
+    "reelStatus": "ready"
+  },
+  {
+    "id": "d1a4e7c2-9b35-4f68-8a10-72c9e5b4d630",
+    "createdAt": "2026-11-10T15:20:00.000Z",
+    "article": {
+      "title": "Gitaar van George Michael brengt 180.000 pond op",
+      "body": "Een gitaar van de overleden Britse zanger George Michael heeft bij een veiling 180.000 pond (215.000 euro) opgebracht, meldt de BBC. De gitaar werd gebruikt in de clip van de hit Faith uit 1987.\n\nEr gingen meer dan dertig memorabilia van de zanger onder de hamer bij het Britse veilinghuis Sworders. De persoonlijke spullen, waaronder gesigneerde foto's en albums, brachten in totaal 238.000 pond (285.000 euro) op.\n\nGeorge Michael brak begin jaren 80 door met Wham!, een populair popduo dat hij vormde met Andrew Ridgeley. In 1986 ging het duo uit elkaar en een jaar later scoorde Michael een enorme hit met het nummer Faith op zijn gelijknamige eerste soloalbum.\n\nGeorge Michael overleed in 2016 op 53-jarige leeftijd aan een combinatie van hart- en leverproblemen.",
+      "source": "voorbeeld",
+      "sourceName": "RSS · BBC",
+      "publishedAt": "16:18",
+      "url": null
+    },
+    "outputs": {
+      "title": "Gitaar van George Michael levert 180.000 pond op",
+      "push": "Een gitaar van George Michael is bij een veiling in Groot-Brittannië voor 180.000 pond verkocht, ruim 215.000 euro. De gitaar is te zien in de clip van Faith uit 1987.",
+      "bullets": [
+        "De gitaar van George Michael bracht 180.000 pond op, omgerekend 215.000 euro.",
+        "Het instrument is te zien in de clip van de hit Faith uit 1987.",
+        "Bij veilinghuis Sworders gingen meer dan dertig memorabilia onder de hamer.",
+        "De persoonlijke spullen brachten samen 238.000 pond op, bijna 285.000 euro.",
+        "George Michael overleed in 2016 op 53-jarige leeftijd."
+      ],
+      "diep": "Een gitaar van de overleden Britse zanger George Michael heeft bij een veiling 180.000 pond opgebracht, omgerekend 215.000 euro. Dat meldt de BBC.\n\nHet instrument werd gebruikt in de clip van de hit Faith uit 1987. Volgens het veilinghuis was de gitaar het meest gewilde object van de veiling.\n\nEr gingen meer dan dertig memorabilia van de zanger onder de hamer bij het Britse veilinghuis Sworders. De persoonlijke spullen, waaronder gesigneerde foto's en albums, brachten in totaal 238.000 pond op.\n\nGeorge Michael brak begin jaren 80 door met Wham!, het duo dat hij vormde met Andrew Ridgeley. In 1986 ging het duo uit elkaar en een jaar later scoorde hij een enorme hit met Faith. Hij overleed in 2016 op 53-jarige leeftijd.",
+      "radio": [
+        {
+          "at": 0,
+          "text": "Een gitaar van George Michael heeft bij een veiling 180.000 pond opgebracht.",
+          "words": 12
+        },
+        {
+          "at": 5,
+          "text": "Dat is omgerekend ongeveer 215.000 euro, meldt de BBC.",
+          "words": 9
+        },
+        {
+          "at": 8,
+          "text": "De gitaar is te zien in de clip van de hit Faith uit 1987.",
+          "words": 14
+        },
+        {
+          "at": 13,
+          "text": "Bij veilinghuis Sworders gingen meer dan dertig memorabilia onder de hamer.",
+          "words": 11
+        },
+        {
+          "at": 18,
+          "text": "De persoonlijke spullen brachten samen 238.000 pond op.",
+          "words": 8
+        },
+        {
+          "at": 21,
+          "text": "George Michael overleed in 2016 op 53-jarige leeftijd.",
+          "words": 8
+        }
+      ],
+      "radioWords": 62,
+      "radioSentences": 6,
+      "en": {
+        "title": "George Michael guitar sells for 180,000 pounds",
+        "lead": "A guitar that belonged to George Michael has sold for 180,000 pounds at an auction in Britain, the BBC reports.",
+        "bullets": [
+          "The guitar fetched 180,000 pounds at auction.",
+          "It featured in the video for the 1987 hit Faith.",
+          "More than thirty items of memorabilia were auctioned by Sworders.",
+          "The collection raised 238,000 pounds in total.",
+          "George Michael died in 2016 at the age of 53."
+        ],
+        "body": "The instrument was used in the music video for Faith, one of the singer's biggest solo hits. The auction house said it attracted the most interest of the sale.\n\nMore than thirty personal items went under the hammer, including signed photographs and albums. Together they raised 238,000 pounds.\n\nGeorge Michael found fame with Wham! in the early 1980s before launching a solo career. He died in 2016 at the age of 53."
+      }
+    },
+    "checks": [
+      {
+        "id": "push",
+        "label": "Push binnen 200",
+        "status": "ok",
+        "detail": "167 van 200 tekens"
+      },
+      {
+        "id": "bullets",
+        "label": "Vijf bullets",
+        "status": "ok",
+        "detail": "5 van 5"
+      },
+      {
+        "id": "money",
+        "label": "Bedragen kloppen",
+        "status": "ok",
+        "detail": "2 bedragen naast de bron gelegd"
+      },
+      {
+        "id": "names",
+        "label": "Namen kloppen",
+        "status": "ok",
+        "detail": "Alle eigennamen staan in de bron"
+      },
+      {
+        "id": "radio",
+        "label": "Audio past",
+        "status": "ok",
+        "detail": "62 woorden · 6 regels"
+      },
+      {
+        "id": "english",
+        "label": "Engels mist bedrag",
+        "status": "warn",
+        "detail": "Niet terug in EN: 215.000 euro"
+      }
+    ],
+    "meta": {
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "ms": 4200,
+      "at": "2026-11-10T15:20:00.000Z"
+    },
+    "audio": null,
+    "reel": {
+      "accent": "#9a6114",
+      "scenes": [
+        {
+          "kind": "intro",
+          "kicker": "CULTUUR",
+          "title": "De gitaar van Faith",
+          "caption": "Een stuk popgeschiedenis ging onder de hamer."
+        },
+        {
+          "kind": "stat",
+          "kicker": "DE OPBRENGST",
+          "title": "£ 180.000",
+          "caption": "omgerekend ruim 215.000 euro."
+        },
+        {
+          "kind": "quote",
+          "kicker": "VEILINGHUIS SWORDERS",
+          "title": "Meer dan dertig memorabilia gingen onder de hamer.",
+          "caption": "Samen brachten ze 238.000 pond op."
+        },
+        {
+          "kind": "outro",
+          "kicker": "STUDIO040",
+          "title": "Lees het hele verhaal",
+          "caption": "De redactie controleerde namen, plaatsen en getallen."
+        }
+      ]
+    },
+    "reelStatus": "ready"
+  },
+  {
+    "id": "4c7e9f21-6a8d-4b53-b2f0-9d81c3e5a742",
+    "createdAt": "2026-11-10T12:45:00.000Z",
+    "article": {
+      "title": "Horeca in Eindhoven groeit met 8 procent, maar de marges blijven dun",
+      "body": "De omzet van de Eindhovense horeca is in het derde kwartaal met 8 procent gegroeid ten opzichte van vorig jaar. Dat blijkt uit cijfers van Koninklijke Horeca Nederland.\n\nDe groei is het sterkst in de binnenstad en op Strijp-S. In de stad zijn 1.240 horecazaken actief, van koffiebars tot restaurants en cafés.\n\nEva de Bruin, eigenaar van koffiebar Coffyn aan de Kleine Berg, merkt dat klanten vaker langskomen. \"De omzet stijgt, maar ik houd minder over,\" zegt ze. \"De inkoop en de lonen zijn harder gestegen.\"\n\nDe brancheorganisatie waarschuwt dat de groei niet automatisch leidt tot hogere winsten. Ondernemers vragen de gemeente om minder regels en meer ruimte voor terrassen.",
+      "source": "voorbeeld",
+      "sourceName": "RSS · Studio040",
+      "publishedAt": "13:40",
+      "url": null
+    },
+    "outputs": {
+      "title": "Eindhovense horeca groeit met 8 procent, marges blijven dun",
+      "push": "De omzet van de Eindhovense horeca is in het derde kwartaal met 8 procent gegroeid. Ondernemers zijn blij, maar wijzen op stijgende kosten en dunne marges.",
+      "bullets": [
+        "De omzet van de Eindhovense horeca groeide in het derde kwartaal met 8 procent.",
+        "In de stad zijn 1.240 horecazaken actief, van koffiebars tot restaurants.",
+        "De groei is het sterkst in de binnenstad en op Strijp-S.",
+        "Eva de Bruin van koffiebar Coffyn aan de Kleine Berg houdt minder over dan vorig jaar.",
+        "De brancheorganisatie vraagt de gemeente om minder regels en meer ruimte voor terrassen."
+      ],
+      "diep": "De omzet van de Eindhovense horeca is in het derde kwartaal met 8 procent gegroeid ten opzichte van dezelfde periode vorig jaar. Dat blijkt uit cijfers van Koninklijke Horeca Nederland.\n\nDe groei is het sterkst in de binnenstad en op Strijp-S. In Eindhoven zijn 1.240 horecazaken actief, van koffiebars tot restaurants en cafés. Vooral de lunch en de vroege avond trekken meer bezoekers.\n\nEva de Bruin, eigenaar van koffiebar Coffyn aan de Kleine Berg, merkt dat er meer klanten komen. \"De omzet stijgt, maar ik houd minder over,\" zegt ze. \"De inkoop en de lonen zijn harder gestegen dan de prijzen die ik durf te vragen.\"\n\nDe brancheorganisatie waarschuwt dat de groei niet automatisch leidt tot hogere winsten. Ondernemers vragen de gemeente om minder regels en meer ruimte voor terrassen. De gemeente zegt komend voorjaar met een horecavisie te komen.",
+      "radio": [
+        {
+          "at": 0,
+          "text": "De omzet van de Eindhovense horeca is met 8 procent gegroeid.",
+          "words": 11
+        },
+        {
+          "at": 4,
+          "text": "Dat blijkt uit cijfers van Koninklijke Horeca Nederland.",
+          "words": 8
+        },
+        {
+          "at": 7,
+          "text": "In de stad zijn 1.240 horecazaken actief.",
+          "words": 7
+        },
+        {
+          "at": 10,
+          "text": "De groei is het sterkst in de binnenstad en op Strijp-S.",
+          "words": 11
+        },
+        {
+          "at": 15,
+          "text": "Ondernemer Eva de Bruin houdt ondanks meer klanten minder over.",
+          "words": 10
+        },
+        {
+          "at": 18,
+          "text": "De branche vraagt de gemeente om minder regels en meer terrassen.",
+          "words": 11
+        }
+      ],
+      "radioWords": 58,
+      "radioSentences": 6,
+      "en": {
+        "title": "Eindhoven hospitality sector grows 8 percent, but margins stay thin",
+        "lead": "Revenue in Eindhoven's hospitality sector rose by 8 percent in the third quarter, but business owners warn that costs are eating into their margins.",
+        "bullets": [
+          "Revenue grew by 8 percent compared with the same quarter last year.",
+          "Eindhoven is home to 1,240 hospitality businesses.",
+          "Growth is strongest in the city centre and on Strijp-S.",
+          "Coffee bar owner Eva de Bruin says she keeps less of her revenue than before.",
+          "The industry association wants fewer rules and more space for terraces."
+        ],
+        "body": "The figures come from Koninklijke Horeca Nederland, the Dutch hospitality association. It says lunch and early evening visits are driving the increase.\n\nBusiness owners point to higher purchasing costs and wages. Eva de Bruin of Coffyn on the Kleine Berg says she is cautious about raising prices.\n\nThe association warns that growth does not automatically translate into profit. It has asked the city for lighter regulation and more room for outdoor terraces."
+      }
+    },
+    "checks": [
+      {
+        "id": "push",
+        "label": "Push binnen 200",
+        "status": "ok",
+        "detail": "155 van 200 tekens"
+      },
+      {
+        "id": "bullets",
+        "label": "Vijf bullets",
+        "status": "ok",
+        "detail": "5 van 5"
+      },
+      {
+        "id": "money",
+        "label": "Bedragen kloppen",
+        "status": "ok",
+        "detail": "3 bedragen naast de bron gelegd"
+      },
+      {
+        "id": "names",
+        "label": "Namen kloppen",
+        "status": "ok",
+        "detail": "Alle eigennamen staan in de bron"
+      },
+      {
+        "id": "radio",
+        "label": "Audio past",
+        "status": "ok",
+        "detail": "58 woorden · 6 regels"
+      },
+      {
+        "id": "english",
+        "label": "Engels compleet",
+        "status": "ok",
+        "detail": "72 woorden"
+      }
+    ],
+    "meta": {
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "ms": 4200,
+      "at": "2026-11-10T12:45:00.000Z"
+    },
+    "audio": null,
+    "reel": {
+      "accent": "#1d6b48",
+      "scenes": [
+        {
+          "kind": "intro",
+          "kicker": "ECONOMIE",
+          "title": "8 procent meer omzet",
+          "caption": "De Eindhovense horeca groeit, maar de marges niet."
+        },
+        {
+          "kind": "stat",
+          "kicker": "DE GROEI",
+          "title": "8 procent",
+          "caption": "omzetgroei in het derde kwartaal."
+        },
+        {
+          "kind": "quote",
+          "kicker": "ONDERNEMER",
+          "title": "De omzet stijgt, maar ik houd minder over.",
+          "caption": "Eva de Bruin · Coffyn, Kleine Berg"
+        },
+        {
+          "kind": "outro",
+          "kicker": "STUDIO040",
+          "title": "Lees het hele verhaal",
+          "caption": "De redactie controleerde namen, plaatsen en getallen."
+        }
+      ]
+    },
+    "reelStatus": "ready"
+  },
+  {
+    "id": "a6d3f8b0-2c47-4e95-91d6-b58f0a7c2e14",
+    "createdAt": "2026-11-10T09:10:00.000Z",
+    "article": {
+      "title": "FC Eindhoven verlengt contract van trainer Maurice Verberne tot 2028",
+      "body": "FC Eindhoven heeft het contract van trainer Maurice Verberne met twee seizoenen verlengd, tot de zomer van 2028. De club maakte dat dinsdag bekend.\n\nVerberne is sinds 2023 trainer van de Eindhovense eerstedivisionist. Onder zijn leiding eindigde de club vorig seizoen in de middenmoot en bereikte het de play-offs.\n\nTechnisch directeur Jan van der Linden noemt de samenwerking \"stabiel en ambitieus\". Volgens hem wil de club de komende jaren doorbouwen met eigen jeugdspelers.\n\nFC Eindhoven speelt zaterdag thuis tegen Telstar. De club hoopt met een overwinning aansluiting te houden bij de bovenste plaatsen.",
+      "source": "voorbeeld",
+      "sourceName": "RSS · Studio040",
+      "publishedAt": "10:05",
+      "url": null
+    },
+    "outputs": {
+      "title": "FC Eindhoven houdt Verberne tot 2028",
+      "push": "FC Eindhoven heeft het contract van trainer Maurice Verberne verlengd tot de zomer van 2028. De club wil met hem doorbouwen aan een ploeg met eigen jeugdspelers.",
+      "bullets": [
+        "FC Eindhoven verlengt het contract van trainer Maurice Verberne tot 2028.",
+        "Verberne is sinds 2023 trainer van de Eindhovense eerstedivisionist.",
+        "Vorig seizoen eindigde de club in de middenmoot en haalde het de play-offs.",
+        "Technisch directeur Jan van der Linden noemt de samenwerking stabiel en ambitieus.",
+        "FC Eindhoven speelt zaterdag thuis tegen Telstar."
+      ],
+      "diep": "FC Eindhoven heeft het contract van trainer Maurice Verberne met twee seizoenen verlengd, tot de zomer van 2028. De club maakte dat dinsdag bekend.\n\nVerberne is sinds 2023 trainer van de Eindhovense eerstedivisionist. Onder zijn leiding eindigde de club vorig seizoen in de middenmoot en bereikte het de play-offs. Dit seizoen staat de ploeg na twaalf wedstrijden op de zevende plaats.\n\nTechnisch directeur Jan van der Linden noemt de samenwerking \"stabiel en ambitieus\". Volgens hem wil de club de komende jaren doorbouwen met eigen jeugdspelers en de selectie gerichter versterken.\n\nFC Eindhoven speelt zaterdag thuis tegen Telstar. De club hoopt met een overwinning aansluiting te houden bij de bovenste plaatsen.",
+      "radio": [
+        {
+          "at": 0,
+          "text": "FC Eindhoven heeft het contract van trainer Maurice Verberne verlengd tot 2028.",
+          "words": 12
+        },
+        {
+          "at": 5,
+          "text": "Verberne is sinds 2023 trainer van de Eindhovense eerstedivisionist.",
+          "words": 9
+        },
+        {
+          "at": 8,
+          "text": "Vorig seizoen eindigde de club in de middenmoot en haalde het de play-offs.",
+          "words": 13
+        },
+        {
+          "at": 13,
+          "text": "Technisch directeur Jan van der Linden noemt de samenwerking stabiel en ambitieus.",
+          "words": 12
+        },
+        {
+          "at": 18,
+          "text": "FC Eindhoven speelt zaterdag thuis tegen Telstar.",
+          "words": 7
+        },
+        {
+          "at": 21,
+          "text": "Met een overwinning hoopt de club aansluiting te houden bij de top.",
+          "words": 12
+        }
+      ],
+      "radioWords": 65,
+      "radioSentences": 6,
+      "en": {
+        "title": "FC Eindhoven extends coach Maurice Verberne's contract until 2028",
+        "lead": "FC Eindhoven has extended the contract of head coach Maurice Verberne by two seasons, keeping him at the club until the summer of 2028.",
+        "bullets": [
+          "FC Eindhoven has extended Maurice Verberne's contract until 2028.",
+          "Verberne has coached the second-tier club since 2023.",
+          "The team finished mid-table and reached the play-offs last season.",
+          "Technical director Jan van der Linden calls the partnership stable and ambitious.",
+          "FC Eindhoven hosts Telstar on Saturday."
+        ],
+        "body": "The club announced the extension on Tuesday. Verberne's new deal runs until the summer of 2028.\n\nUnder Verberne, Eindhoven finished mid-table last season and reached the play-offs. The team is currently seventh after twelve matches.\n\nTechnical director Jan van der Linden said the club wants to build on its own youth players in the coming years. Eindhoven hosts Telstar on Saturday."
+      }
+    },
+    "checks": [
+      {
+        "id": "push",
+        "label": "Push binnen 200",
+        "status": "ok",
+        "detail": "161 van 200 tekens"
+      },
+      {
+        "id": "bullets",
+        "label": "Vijf bullets",
+        "status": "ok",
+        "detail": "5 van 5"
+      },
+      {
+        "id": "money",
+        "label": "Bedragen kloppen",
+        "status": "ok",
+        "detail": "3 bedragen naast de bron gelegd"
+      },
+      {
+        "id": "names",
+        "label": "Namen kloppen",
+        "status": "ok",
+        "detail": "Alle eigennamen staan in de bron"
+      },
+      {
+        "id": "radio",
+        "label": "Audio past",
+        "status": "ok",
+        "detail": "65 woorden · 6 regels"
+      },
+      {
+        "id": "english",
+        "label": "Engels compleet",
+        "status": "ok",
+        "detail": "61 woorden"
+      }
+    ],
+    "meta": {
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "ms": 4200,
+      "at": "2026-11-10T09:10:00.000Z"
+    },
+    "audio": null,
+    "reel": null,
+    "reelStatus": "pending"
+  }
+]
